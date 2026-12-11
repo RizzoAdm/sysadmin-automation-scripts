@@ -1,0 +1,6 @@
+{
+  "markdown.copyFiles.destination": {
+    "**/*.md": "screenshots/${fileName}"
+  },
+  "markdown.updateLinksOnFileMove.enabled": "always"
+}
