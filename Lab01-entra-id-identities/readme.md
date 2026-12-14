@@ -9,7 +9,8 @@ Create users and groups in Microsoft Entra ID.
 ![alt text](screenshots/create-users.png)
 
 2. Created security group: grp-marketing and IT Lab Administrators
-![alt text](screenshots/image.png)
+![alt text](screenshots/groups.png)
+![alt text](screenshots/it-lab-administrators.png)
 
 ## Issues & fixes
 - Dynamic groups returned 401: they require Entra ID P1.
